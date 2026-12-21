@@ -1,0 +1,184 @@
+region,ciudad,nombre,url
+Arica y Parinacota,Arica,SoyArica,https://www.soyarica.cl
+Arica y Parinacota,Arica,El Morrocotudo,https://www.elmorrocotudo.cl
+Arica y Parinacota,Arica,Arica al Día,https://www.aricaldia.cl
+Arica y Parinacota,Arica,Arica Hoy,https://www.aricahoy.cl
+Arica y Parinacota,Arica,Chasquis,https://www.chasquis.cl
+Arica y Parinacota,Arica,Arica365,https://www.arica365.cl
+Arica y Parinacota,Arica,Frontera Norte,https://www.fronteranorte.cl
+Arica y Parinacota,Arica,El Morro de Arica,https://www.elmorrodearica.cl
+Tarapacá,Iquique,SoyIquique,https://www.soyiquique.cl
+Tarapacá,Iquique,El Boyaldía,https://www.elboyaldia.cl
+Tarapacá,Iquique,El Longino,https://www.diariolongino.cl
+Tarapacá,Iquique,El Sol de Iquique,https://www.elsoldeiquique.cl
+Tarapacá,Iquique,El Reportero,https://www.elreporterodeiquique.com
+Tarapacá,Iquique,Tarapacá Online,https://www.tarapacaonline.cl
+Tarapacá,Iquique,Iquique Online,https://www.iquiqueonline.cl
+Tarapacá,Iquique,CEI Noticias,https://www.ceinoticias.cl
+Tarapacá,Alto Hospicio,El Nortino,https://www.diarioelnortino.cl
+Antofagasta,Antofagasta,El Diario de Antofagasta,https://www.diarioantofagasta.cl
+Antofagasta,Antofagasta,SoyAntofagasta,https://www.soyantofagasta.cl
+Antofagasta,Antofagasta,El Nortero,https://www.elnortero.cl
+Antofagasta,Antofagasta,Antofagasta Noticias,https://www.antofagastanoticias.cl
+Antofagasta,Antofagasta,Timeline,https://www.timeline.cl
+Antofagasta,Calama,El América,https://www.elamerica.cl
+Antofagasta,Calama,SoyCalama,https://www.soycalama.cl
+Antofagasta,Calama,En la Línea,https://www.enlalinea.cl
+Antofagasta,Tocopilla,La Estrella de Tocopilla,https://www.estrellatocopilla.cl
+Atacama,Copiapó,Atacama Noticias,https://www.atacamanoticias.cl
+Atacama,Copiapó,Tierramarillano,https://www.tierramarillano.cl
+Atacama,Copiapó,El Quehaydecierto,https://www.elquehaydecierto.cl
+Atacama,Copiapó,SoyCopiapó,https://www.soycopiapo.cl
+Atacama,Copiapó,Atacama en Línea,https://www.atacamaenlinea.cl
+Atacama,Chañaral,Diario Chañarcillo,https://www.chanarcillo.cl
+Atacama,Vallenar,El Noticiero del Huasco,https://www.elnoticierodelhuasco.cl
+Coquimbo,La Serena,El Día,https://www.diarioeldia.cl
+Coquimbo,La Serena,El Observatodo,https://www.elobservatodo.cl
+Coquimbo,La Serena,La Serena Online,https://www.laserenaonline.cl
+Coquimbo,La Serena,El Serenense,https://www.elserenense.cl
+Coquimbo,Ovalle,El Ovallino,https://www.elovallino.cl
+Coquimbo,Ovalle,Ovalle Hoy,https://www.ovallehoy.cl
+Coquimbo,Ovalle,La Perla del Limarí,https://www.laperladellimari.cl
+Coquimbo,Coquimbo,La Región,https://www.diariolaregion.cl
+Coquimbo,Coquimbo,El Regional,https://www.elregional.cl
+Coquimbo,Coquimbo,El Coquimbano,https://www.elcoquimbano.cl
+Coquimbo,Los Vilos,David Noticias,https://www.davidnoticias.cl
+Valparaíso,Valparaíso,SoyValparaíso,https://www.soyvalparaiso.cl
+Valparaíso,Valparaíso,Epicentro Chile,https://www.epicentrochile.com
+Valparaíso,Valparaíso,La Quinta,https://www.diariolaquinta.cl
+Valparaíso,Valparaíso,La Región Hoy,https://www.laregionhoy.cl
+Valparaíso,Valparaíso,G5 Noticias,https://www.g5noticias.cl
+Valparaíso,Quillota,El Observador,https://www.observador.cl
+Valparaíso,Quillota,SoyQuillota,https://www.soyquillota.cl
+Valparaíso,Quillota,Más Noticia,https://www.masnoticia.cl
+Valparaíso,San Felipe,El Trabajo,https://www.eltrabajo.cl
+Valparaíso,San Felipe,El Aconcagua,https://www.elaconcagua.cl
+Valparaíso,San Felipe,Aconcagua Digital,https://www.aconcaguadigital.cl
+Valparaíso,San Antonio,El Líder,https://www.lidersanantonio.cl
+Valparaíso,San Antonio,El Proa,https://www.elproa.cl
+Valparaíso,Los Andes,El Andino,https://www.elandino.cl
+Valparaíso,Los Andes,Los Andes On Line,https://www.losandesonline.cl
+Valparaíso,Los Andes,El Informador,https://www.elinformador.cl
+O'Higgins,Rancagua,El Tipógrafo,https://www.eltipografo.cl
+O'Higgins,Rancagua,El Rancagüino,https://www.elrancaguino.cl
+O'Higgins,Rancagua,El Pulso,https://www.diarioelpulso.cl
+O'Higgins,Rancagua,El Rancahuaso,https://www.elrancahuaso.cl
+O'Higgins,Rancagua,El Cachapoal,https://www.elcachapoal.cl
+O'Higgins,Rancagua,La Noticia,https://www.lanoticia.cl
+O'Higgins,Rancagua,Hora de Noticias,https://www.horadenoticias.cl
+O'Higgins,Santa Cruz,El Cóndor,https://www.diariocondor.cl
+O'Higgins,Santa Cruz,HDN,https://www.hdn.cl
+O'Higgins,San Fernando,Diario VI Región,https://www.diarioviregion.cl
+O'Higgins,San Fernando,La Tribuna de Colchagua,https://www.latribunadecolchagua.cl
+O'Higgins,Pichilemu,El Marino,https://www.diarioelmarino.cl
+Maule,Talca,El Amaule,https://www.elamaule.cl
+Maule,Talca,Red Maule,https://www.redmaule.com
+Maule,Talca,El Centro,https://www.diarioelcentro.cl
+Maule,Talca,Atentos,https://www.atentos.cl
+Maule,Talca,El Maule Informa,https://www.elmauleinforma.cl
+Maule,Talca,Diario Talca,https://www.diariotalca.cl
+Maule,Talca,Maule Hoy,https://www.maulehoy.cl
+Maule,Talca,En Línea Maule,https://www.enlineamaule.cl
+Maule,Linares,El Heraldo,https://www.diarioelheraldo.cl
+Maule,Linares,Linares en Línea,https://www.linaresenlinea.cl
+Maule,Linares,El Lector,https://www.lectoronline.cl
+Maule,Linares,Linares Noticia,https://www.linaresnoticia.cl
+Maule,Linares,Séptima Página Noticias,https://www.septimapaginanoticias.cl
+Maule,Linares,Diario Linares,https://www.diariolinares.cl
+Maule,Curicó,La Prensa,https://www.diariolaprensa.cl
+Maule,Curicó,Diario Curicó,https://www.diariocurico.cl
+Maule,Curicó,Prensa Curicó,https://www.prensacurico.cl
+Maule,Curicó,Crónica Noticias,https://www.cronicanoticias.cl
+Maule,Cauquenes,Diario Cauquenes,https://www.diariocauquenes.cl
+Maule,Cauquenes,CauquenesNet,https://www.cauquenesnet.cl
+Ñuble,Chillán,La Discusión,https://www.ladiscusion.cl
+Ñuble,Chillán,Chillán Online,https://www.chillanonline.cl
+Ñuble,Chillán,Crónica Chillán,https://www.cronicachillan.cl
+Ñuble,Chillán,Ñuble Digital,https://www.nubledigital.cl
+Ñuble,San Carlos,El Sancarlino,https://www.elsancarlino.cl
+Ñuble,San Carlos,San Carlos On Line,https://www.sancarlosonline.cl
+Ñuble,San Carlos,San Carlos al Día,https://www.sancarlosaldia.cl
+Ñuble,San Carlos,La Fontana,https://www.lafontana.cl
+Ñuble,Quirihue,Órbita Noticias,https://www.orbitanoticias.cl
+Biobío,Concepción,BioBioChile,https://www.biobiochile.cl
+Biobío,Concepción,SoyConcepción,https://www.soyconcepcion.cl
+Biobío,Concepción,Página 7,https://www.pagina7.cl
+Biobío,Concepción,Sabes,https://www.sabes.cl
+Biobío,Concepción,Diario Concepción,https://www.diarioconcepcion.cl
+Biobío,Concepción,Resumen,https://www.resumen.cl
+Biobío,Concepción,El Concecuente,https://www.elconcecuente.cl
+Biobío,Los Ángeles,La Tribuna,https://www.latribuna.cl
+Biobío,Los Ángeles,El Contraste,https://www.elcontraste.cl
+Biobío,Los Ángeles,Angelino,https://www.angelino.cl
+La Araucanía,Temuco,SoyTemuco,https://www.soytemuco.cl
+La Araucanía,Temuco,Araucanía Diario,https://www.araucaniadiario.cl
+La Araucanía,Temuco,Clave 9,https://www.clave9.cl
+La Araucanía,Temuco,Araucanía Noticias,https://www.araucanianoticias.cl
+La Araucanía,Temuco,La Opiñón,https://www.laopinon.cl
+La Araucanía,Temuco,Temuco21,https://www.tiempo21.cl
+La Araucanía,Temuco,Temuco Diario,https://www.temucodiario.cl
+La Araucanía,Temuco,Primera Nota,https://www.primeranota.cl
+La Araucanía,Temuco,Prensa Ciudadana,https://www.prensaciudadana.cl
+La Araucanía,Temuco,Alerta Noticias,https://www.alertanoticiastemuco.cl
+La Araucanía,Temuco,El Periódico,https://www.elperiodico.cl
+La Araucanía,Temuco,Novena Digital,https://www.novenadigital.cl
+La Araucanía,Angol,Las Noticias de Malleco,https://www.lasnoticiasdemalleco.cl
+La Araucanía,Angol,Malleco 7,https://www.malleco7.cl
+La Araucanía,Angol,Angol Noticias,https://www.angolnoticiasnew.cl
+La Araucanía,Angol,El Diario de la Araucanía,https://www.eldiariodelaaraucania.cl
+La Araucanía,Villarrica,Noticias del Lago,https://www.noticiasdellago.cl
+Los Ríos,Valdivia,Diario de Valdivia,https://www.diariodevaldivia.cl
+Los Ríos,Valdivia,Río en Línea,https://www.rioenlinea.cl
+Los Ríos,Valdivia,SoyValdivia,https://soychile.cl/valdivia
+Los Ríos,Valdivia,Diario Laguino,https://www.diariolaguino.cl
+Los Ríos,Valdivia,El Naveghable,https://www.elnaveghable.cl
+Los Ríos,Valdivia,Los Ríos,https://www.periodicolosrios.cl
+Los Ríos,Valdivia,Los Ríos al Día,https://www.losriosaldia.cl
+Los Ríos,Valdivia,Los Ríos Noticias,https://www.losriosnoticias.cl
+Los Ríos,Valdivia,Informa al Minuto,https://www.informaalminuto.cl
+Los Ríos,La Unión,Noticias Los Ríos,https://www.noticiaslosrios.cl
+Los Ríos,La Unión,El Ranco,https://www.diarioelranco.cl
+Los Ríos,La Unión,La Unión,https://www.diariolaunion.cl
+Los Ríos,Paillaco,La Voz de Paillaco,https://www.lavozdepaillaco.cl
+Los Ríos,Paillaco,Diario Paillaco,https://www.diariopaillaco.cl
+Los Ríos,Paillaco,El Paila,https://www.lapaila.cl
+Los Ríos,Río Bueno,Diario Río Bueno,https://www.diarioriobueno.cl
+Los Ríos,Futrono,Diario Futrono,https://www.diariofutrono.cl
+Los Ríos,Lago Ranco,Diario Lago Ranco,https://www.diariolagoranco.cl
+Los Ríos,Lanco,Diario Lanco,https://www.diariolanco.cl
+Los Ríos,Máfil,Diario Máfil,https://www.diariomafil.cl
+Los Ríos,Panguipulli,El Diario Panguipulli,https://www.eldiariopanguipulli.cl
+Los Ríos,Panguipulli,Central Noticias,https://www.centralnoticias.cl
+Los Ríos,San José de la Mariquina,Diario San José,https://www.diariosanjose.cl
+Los Lagos,Puerto Montt,SoyPuertoMontt,https://www.soypuertomontt.cl
+Los Lagos,Puerto Montt,El Repuertero,https://www.elrepuertero.cl
+Los Lagos,Puerto Montt,Diario de Puerto Montt,https://www.diariodepuertomontt.cl
+Los Lagos,Puerto Montt,Datos Sur,https://www.datossur.cl
+Los Lagos,Puerto Montt,Diario Chiloé,https://www.diariochiloe.cl
+Los Lagos,Puerto Montt,Guardián del Sur,https://www.guardiandelsur.cl
+Los Lagos,Puerto Montt,Diario Digital Los Lagos,https://www.diarioloslagos.cl
+Los Lagos,Osorno,Central Noticias,https://www.centralnoticia.cl
+Los Lagos,Osorno,País Lobo,https://www.paislobo.cl
+Los Lagos,Osorno,SoyOsorno,https://www.soyosorno.cl
+Los Lagos,Osorno,El Vacanudo,https://www.elvacanudo.cl
+Los Lagos,Osorno,Diario de Osorno,https://www.diariodeosorno.cl
+Los Lagos,Castro,SoyChiloé,https://www.soychiloe.cl
+Los Lagos,Castro,El Insular,https://www.elinsular.cl
+Los Lagos,Castro,Noticias Chiloé,https://www.noticiaschiloe.cl
+Los Lagos,Puerto Varas,El Heraldo Austral,https://www.eha.cl
+Los Lagos,Puerto Varas,Diario Puerto Varas,https://www.diariopuertovaras.cl
+Los Lagos,Calbuco,El Calbucano,https://www.elcalbucano.cl
+Los Lagos,Chaitén,El Huemul,https://www.elhuemul.cl
+Los Lagos,Ancud,La Opinión de Chiloé,https://www.laopiniondechiloe.cl
+Aysén,Coyhaique,El Divisadero,https://www.eldivisadero.cl
+Aysén,Coyhaique,Diario Regional Aysén,https://www.diarioregionalaysen.cl
+Aysén,Coyhaique,EPDNoticias,https://www.elpatagondomingo.cl
+Aysén,Puerto Aysén,Aysén Ahora,https://www.aysenahora.cl
+Magallanes,Punta Arenas,La Prensa Austral,https://www.laprensaaustral.cl
+Magallanes,Punta Arenas,El Pingüino,https://www.elpinguino.com
+Magallanes,Punta Arenas,El Magallánico,https://www.elmagallanico.com
+Magallanes,Punta Arenas,El Magallanews,https://www.elmagallanews.cl
+Magallanes,Punta Arenas,Ovejero Noticias,https://www.ovejeronoticias.cl
+Magallanes,Punta Arenas,Diálogo Sur,https://www.dialogosur.cl
+Magallanes,Puerto Natales,El Tirapiedras,https://www.eltirapiedras.cl
+Magallanes,Puerto Natales,Opinión Sur,https://www.opinionsur.cl
