@@ -1,38 +1,26 @@
 name: Actualizar noticias
-
 on:
   workflow_dispatch:
   schedule:
     - cron: "0 */3 * * *"
-
 permissions:
   contents: write
-
 jobs:
   run:
     runs-on: ubuntu-latest
     steps:
-      - name: Descargar el repositorio
-        uses: actions/checkout@v4
-
-      - name: Instalar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Instalar dependencias
-        run: pip install -r requirements.txt
-
-      - name: Leer noticias y generar la web
-        run: |
+      - run: pip install -r requirements.txt
+      - run: |
           python rss_reader.py update
           python rss_reader.py export
           python rss_reader.py guion > docs/guion.md
-
-      - name: Guardar cambios
-        run: |
+      - run: |
           git config user.name "radar-bot"
           git config user.email "bot@users.noreply.github.com"
           git add news.db docs/data.json docs/guion.md
-          git commit -m "Actualización" || echo "sin cambios"
+          git commit -m "Actualizacion" || echo "sin cambios"
           git push
